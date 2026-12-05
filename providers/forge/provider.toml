@@ -1,0 +1,5 @@
+name = "Voxell Forge"
+env = ["FORGE_API_KEY"]
+npm = "@voxell/forge-ai-provider"
+api = "https://api.voxell.ai/v1"
+doc = "https://voxell.ai/forge/"
